@@ -1,0 +1,100 @@
+[
+   {
+     "key": "ctrl+shift+down",
+     "command": "cursorMove",
+     "args": {
+       "to": "down",
+       "by": "line",
+       "value": 5
+     }
+   },
+   {
+     "key": "ctrl+shift+up",
+     "command": "cursorMove",
+     "args": {
+       "to": "up",
+       "by": "line",
+       "value": 5
+     }
+   },
+   {
+     "key": "ctrl+down",
+     "command": "cursorMove",
+     "args": {
+       "to": "down",
+       "by": "line",
+       "value": 15
+     }
+   },
+   {
+     "key": "ctrl+up",
+     "command": "cursorMove",
+     "args": {
+       "to": "up",
+       "by": "line",
+       "value": 15
+     }
+   },
+   {
+     "key": "ctrl+shift+right",
+     "command": "cursorEnd"
+   },
+   {
+     "key": "ctrl+shift+left",
+     "command": "cursorHome"
+   },
+   {
+     "key": "ctrl+'",
+     "command": "workbench.action.terminal.toggleTerminal"
+   },
+   {
+   "key": "alt+1",
+   "command": "workbench.action.focusFirstEditorGroup"
+   },
+   {
+   "key": "alt+2",
+   "command": "workbench.action.focusSecondEditorGroup"
+   },
+   {
+       "key": "ctrl+[",
+       "command": "workbench.action.terminal.resizePaneUp"
+   },
+   {
+       "key": "ctrl+]",
+       "command": "workbench.action.terminal.resizePaneDown"
+   },
+   {
+   "key": "alt+right",
+   "command": "workbench.action.increaseViewSize",
+   "when": "editorFocus"
+   },
+   {
+   "key": "alt+left",
+   "command": "workbench.action.decreaseViewSize",
+   "when": "editorFocus"
+  },
+  {
+    "key": "ctrl+;",
+    "command": "editor.action.commentLine",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+/",
+    "command": "-editor.action.commentLine",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+alt+;",
+    "command": "runCommands",
+    "args": {
+        "commands": [
+            "cursorEnd",
+            {
+                "command": "type",
+                "args": { "text": ";" }
+            }
+        ]
+    },
+    "when": "editorTextFocus && !editorReadonly"
+}
+]

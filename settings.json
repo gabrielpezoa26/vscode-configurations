@@ -1,0 +1,11 @@
+{
+    "workbench.colorTheme": "Dracula Theme Soft",
+    "extensions.ignoreRecommendations": true,
+    "workbench.startupEditor": "none",
+    "editor.renderWhitespace": "all",
+    "42header.username": "gcesar-n",
+    "editor.minimap.enabled": false,
+    "editor.insertSpaces": false,
+    "editor.detectIndentation": false,
+    "workbench.panel.defaultLocation": "bottom"
+}
